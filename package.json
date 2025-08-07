@@ -5,6 +5,7 @@
   "dependencies": {
     "@types/react": "^18.2.0",
     "@types/react-dom": "^18.2.0",
+    "@vercel/speed-insights": "^1.2.0",
     "gsap": "^3.13.0",
     "ogl": "^0.0.78",
     "react": "^18.2.0",
