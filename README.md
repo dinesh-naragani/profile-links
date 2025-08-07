@@ -1,153 +1,188 @@
 # Dinesh Naragani - Portfolio
 
-A beautiful, modern portfolio website built with React and featuring an interactive Galaxy background using WebGL shaders.
+A modern, responsive portfolio website built with React and Vite, featuring an animated background and professional design.
 
 ## ✨ Features
 
-- **Interactive Galaxy Background**: Stunning animated starfield with WebGL shaders using OGL
-- **Modern Design**: Clean, minimalist design with smooth animations and hover effects
-- **Responsive**: Fully responsive design that works on all devices
-- **F1 Fonts**: Uses F1 Regular, F1 Turbo, and F1 Torque fonts for a unique look
-- **Glass Morphism**: Beautiful glassmorphism effects on portfolio cards
-- **Smooth Animations**: Staggered animations and floating effects
+- **Modern React 18** with Vite build tool
+- **Animated Squares Background** with interactive hover effects
+- **Responsive Design** optimized for all devices
+- **Professional UI** with Gilroy font and smooth animations
+- **SEO Optimized** with meta tags and Open Graph
+- **Performance Optimized** for production deployment
+- **Social Media Integration** with custom SVG icons
 
-## 🚀 Getting Started
+## 🚀 Live Demo
 
-### Prerequisites
+Visit the live portfolio: **[dineshn.xyz](https://dineshn.xyz)**
 
-- Node.js (version 16 or higher)
-- npm or yarn
+## 🛠️ Technologies Used
 
-### Installation
+- **React 18** - Modern UI library
+- **Vite** - Fast build tool and dev server
+- **CSS3** - Advanced styling with animations
+- **HTML5 Canvas** - Animated background
+- **Gilroy Font** - Professional typography
+- **Vercel** - Production deployment
 
-1. Clone the repository:
-```bash
-git clone <repository-url>
-cd profile-links
-```
+## 📦 Installation
 
-2. Install dependencies:
-```bash
-npm install
-```
+1. **Clone the repository**
+   ```bash
+   git clone <your-repo-url>
+   cd profile-links
+   ```
 
-3. Start the development server:
-```bash
-npm run dev
-```
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-4. Open your browser and navigate to `http://localhost:3000`
+3. **Start development server**
+   ```bash
+   npm run dev
+   ```
 
-## 🛠️ Build for Production
+4. **Build for production**
+   ```bash
+   npm run build
+   ```
 
-```bash
-npm run build
-```
-
-## 📁 Project Structure
+## 🏗️ Project Structure
 
 ```
 profile-links/
 ├── public/
-│   ├── profile.jpg
-│   └── index.html
+│   ├── index.html          # Main HTML file
+│   ├── profile.jpg         # Profile image
+│   └── favicon.ico         # Favicon
 ├── src/
 │   ├── components/
-│   │   ├── Galaxy.jsx          # WebGL Galaxy background component
-│   │   ├── Galaxy.css
-│   │   ├── Profile.jsx         # Main profile component
-│   │   └── Profile.css
-│   ├── App.jsx                 # Main app component
-│   ├── App.css
-│   ├── main.jsx               # React entry point
-│   └── index.css              # Global styles
-├── package.json
-├── vite.config.js
-└── README.md
+│   │   ├── Profile.jsx     # Main profile component
+│   │   ├── Profile.css     # Profile styles
+│   │   ├── Squares.jsx     # Animated background
+│   │   └── Squares.css     # Background styles
+│   ├── App.jsx             # Main app component
+│   ├── App.css             # App styles
+│   ├── main.jsx            # React entry point
+│   └── index.css           # Global styles
+├── package.json            # Dependencies and scripts
+├── vite.config.js          # Vite configuration
+├── vercel.json             # Vercel deployment config
+└── README.md               # Project documentation
 ```
 
-## 🎨 Galaxy Background
+## 🎨 Customization
 
-The Galaxy component uses WebGL shaders to create an interactive starfield background with the following features:
+### Colors & Styling
+- **Background**: Pure black (`#000000`)
+- **Text**: White (`#ffffff`)
+- **Buttons**: Light grey (`#f5f5f5`) with hover effects
+- **Font**: Gilroy (300-900 weights)
 
-- **Mouse Interaction**: Stars respond to mouse movement
-- **Customizable**: Adjustable density, glow intensity, saturation, and hue
-- **Performance Optimized**: Efficient WebGL rendering
-- **Transparent Background**: Allows for overlay content
-
-### Galaxy Props
-
-```jsx
-<Galaxy 
-  mouseRepulsion={false}      // Disable mouse repulsion
-  mouseInteraction={true}     // Enable mouse interaction
-  density={1.5}              // Star density
-  glowIntensity={0.5}        // Star glow intensity
-  saturation={0.8}           // Color saturation
-  hueShift={240}             // Color hue shift
-  transparent={true}         // Transparent background
-/>
+### Social Links
+Update the `socialLinks` array in `src/components/Profile.jsx`:
+```javascript
+const socialLinks = [
+  {
+    href: "mailto:your-email@example.com",
+    icon: "email-svg",
+    title: "Email"
+  },
+  // Add more social links...
+]
 ```
 
-## 🎯 Technologies Used
+### Portfolio Cards
+Update the `portfolioCards` array in `src/components/Profile.jsx`:
+```javascript
+const portfolioCards = [
+  {
+    href: "https://your-project.com",
+    title: "Project Name"
+  },
+  // Add more projects...
+]
+```
 
-- **React 18**: Modern React with hooks
-- **Vite**: Fast build tool and dev server
-- **OGL**: WebGL library for the Galaxy component
-- **CSS3**: Advanced styling with animations and effects
-- **Font Awesome**: Icons for social links
+## 🚀 Deployment
+
+### Vercel (Recommended)
+1. **Connect your GitHub repository to Vercel**
+2. **Deploy automatically** - Vercel will detect the Vite configuration
+3. **Custom domain** - Add your domain in Vercel dashboard
+
+### Manual Deployment
+1. **Build the project**
+   ```bash
+   npm run build
+   ```
+2. **Upload the `dist` folder** to your hosting provider
+
+## ⚡ Performance Optimizations
+
+- **Code Splitting**: Vendor chunks for React libraries
+- **Asset Optimization**: Compressed images and minified code
+- **Caching**: Long-term caching for static assets
+- **Security Headers**: XSS protection and content security
+- **SEO**: Meta tags and Open Graph optimization
+
+## 🔧 Configuration Files
+
+### `vercel.json`
+- **Build settings** for Vercel deployment
+- **Security headers** for production
+- **Caching rules** for optimal performance
+- **SPA routing** configuration
+
+### `vite.config.js`
+- **Production build** optimization
+- **Code splitting** configuration
+- **Console removal** in production
+- **Dependency optimization**
 
 ## 📱 Responsive Design
 
-The website is fully responsive and optimized for:
-- Desktop (1200px+)
-- Tablet (768px - 1199px)
-- Mobile (320px - 767px)
+- **Desktop**: Full layout with all features
+- **Tablet**: Optimized spacing and sizing
+- **Mobile**: Compact layout with touch-friendly buttons
 
-## 🎨 Design Features
+## 🎯 Features
 
-- **Glassmorphism**: Translucent cards with backdrop blur
-- **Gradient Effects**: Beautiful color gradients throughout
-- **Hover Animations**: Smooth hover effects on all interactive elements
-- **Staggered Animations**: Cards animate in with delays
-- **Floating Effects**: Social icons have subtle floating animations
+### Animated Background
+- **Interactive Squares**: Hover effects on grid
+- **Smooth Animation**: Diagonal movement
+- **Performance Optimized**: Canvas-based rendering
 
-## 🔧 Customization
+### Professional Design
+- **Modern Typography**: Gilroy font family
+- **Smooth Animations**: CSS transitions and keyframes
+- **Glassmorphism Effects**: Subtle overlays and shadows
+- **Hover Interactions**: Enhanced user experience
 
-### Colors
-The color scheme can be customized in the CSS files:
-- Primary gradient: `#60a5fa` to `#a78bfa`
-- Background: `#0a0e14` to `#1a252f`
-- Text: `#f8fafc` to `#e2e8f0`
+### Social Integration
+- **Custom SVG Icons**: Scalable and crisp
+- **Hover Effects**: Smooth animations
+- **Accessibility**: Proper ARIA labels
 
-### Fonts
-The project uses F1 fonts with fallbacks:
-- F1 Regular: General text
-- F1 Turbo: Headings and titles
-- F1 Torque: Card titles
+## 🤝 Contributing
 
-### Galaxy Settings
-Adjust the Galaxy component props to customize the background:
-- `density`: Controls star density
-- `glowIntensity`: Controls star brightness
-- `saturation`: Controls color intensity
-- `hueShift`: Controls color palette
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Submit a pull request
 
 ## 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).
 
-## 👤 Author
+## 📞 Contact
 
-**Dinesh Naragani**
-- Email: dineshnaragani4295@gmail.com
-- Instagram: [@dineshhh.06](https://instagram.com/dineshhh.06)
-- LinkedIn: [dinesh-naragani](https://linkedin.com/in/dinesh-naragani)
-- GitHub: [dinesh-n-06](https://github.com/dinesh-n-06)
-- Website: [dineshn.xyz](https://dineshn.xyz)
+- **Website**: [dineshn.xyz](https://dineshn.xyz)
+- **Email**: dineshnaragani4295@gmail.com
+- **LinkedIn**: [Dinesh Naragani](https://linkedin.com/in/dinesh-naragani)
+- **GitHub**: [dinesh-n-06](https://github.com/dinesh-n-06)
 
-## 🌟 Acknowledgments
+---
 
-- OGL library for WebGL functionality
-- Font Awesome for icons
-- Google Fonts for typography
+Built with ❤️ by Dinesh Naragani
