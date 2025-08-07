@@ -8,15 +8,15 @@ function App() {
     <div className="app">
       {/* Squares Background */}
       <div className="squares-container">
-        <Squares 
-          speed={0.3} 
+        <Squares
+          speed={0.3}
           squareSize={50}
           direction='diagonal'
           borderColor='rgba(255, 255, 255, 0.1)'
           hoverFillColor='rgba(255, 255, 255, 0.05)'
         />
       </div>
-      
+
       {/* Content */}
       <div className="content">
         <Profile />

@@ -24,9 +24,7 @@
   position: relative;
   z-index: 10;
   width: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  max-width: 420px;
 }
 
 /* Smooth scrollbar */
