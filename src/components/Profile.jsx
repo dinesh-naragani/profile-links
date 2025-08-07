@@ -70,8 +70,8 @@ const Profile = () => {
       title: "Competitive Programming Stats"
     },
     {
-      href: "https://myanimelist.net/profile/d-nex",
-      title: "MyAnimeList"
+      href: "/resume.pdf",
+      title: "Resume"
     }
   ]
 

@@ -146,26 +146,30 @@
 }
 
 .portfolio-card {
-    /* Pill-shaped buttons with slight grey background */
-    background: #f5f5f5;
-    border: none;
+    /* Enhanced pill-shaped buttons with better styling */
+    background: linear-gradient(135deg, #ffffff, #f8f9fa);
+    border: 2px solid rgba(0, 0, 0, 0.08);
     border-radius: 50px;
-    padding: 16px 32px;
+    padding: 18px 36px;
     display: flex;
     justify-content: center;
     align-items: center;
     cursor: pointer;
     transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     text-decoration: none;
-    color: #333333;
+    color: #2d3748;
     position: relative;
     overflow: hidden;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: 
+        0 4px 12px rgba(0, 0, 0, 0.08),
+        0 2px 4px rgba(0, 0, 0, 0.04),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
     animation: slideInUp 0.6s ease-out forwards;
     opacity: 0;
     transform: translateY(30px);
     text-align: center;
-    font-weight: 600;
+    font-weight: 700;
+    backdrop-filter: blur(10px);
 }
 
 @keyframes slideInUp {
@@ -210,12 +214,14 @@
 }
 
 .portfolio-card:hover {
-    background: #e8e8e8;
-    transform: translateY(-4px) scale(1.02);
+    background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+    border-color: rgba(0, 0, 0, 0.12);
+    transform: translateY(-6px) scale(1.03);
     box-shadow: 
-        0 8px 25px rgba(0, 0, 0, 0.15),
-        0 4px 10px rgba(0, 0, 0, 0.1);
-    color: #000000;
+        0 12px 32px rgba(0, 0, 0, 0.12),
+        0 6px 16px rgba(0, 0, 0, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    color: #1a202c;
 }
 
 .portfolio-card:active {
@@ -225,19 +231,21 @@
 
 .card-title {
     font-size: 16px;
-    font-weight: 800;
-    color: #333333;
-    letter-spacing: -0.2px;
+    font-weight: 900;
+    color: #2d3748;
+    letter-spacing: -0.3px;
     transition: all 0.3s ease;
     font-family: 'Gilroy', sans-serif;
     position: relative;
     z-index: 1;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
 }
 
 .portfolio-card:hover .card-title {
-    color: #000000;
-    transform: scale(1.05);
+    color: #1a202c;
+    transform: scale(1.08);
     font-weight: 900;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 /* Enhanced responsive design */
@@ -286,12 +294,13 @@
     }
     
     .portfolio-card {
-        padding: 14px 28px;
+        padding: 16px 32px;
         border-radius: 45px;
     }
     
     .card-title {
         font-size: 15px;
+        font-weight: 900;
     }
 }
 
@@ -344,10 +353,11 @@
     }
     
     .portfolio-card {
-        padding: 12px 24px;
+        padding: 14px 28px;
     }
     
     .card-title {
         font-size: 14px;
+        font-weight: 900;
     }
 }
