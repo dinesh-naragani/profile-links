@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Gilroy', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #000000; /* Pure black background */
+  color: white;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Custom font loading fallbacks */
+@font-face {
+  font-family: 'F1 Regular';
+  src: url('https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'F1 Turbo';
+  src: url('https://fonts.googleapis.com/css2?family=Inter:wght@700&display=swap');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'F1 Torque';
+  src: url('https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap');
+  font-display: swap;
+}
