@@ -181,7 +181,7 @@ This project is open source and available under the [MIT License](LICENSE).
 - **Website**: [dineshn.xyz](https://dineshn.xyz)
 - **Email**: dineshnaragani4295@gmail.com
 - **LinkedIn**: [Dinesh Naragani](https://linkedin.com/in/dinesh-naragani)
-- **GitHub**: [dinesh-n-06](https://github.com/dinesh-n-06)
+- **GitHub**: [dinesh-naragani](https://github.com/dinesh-naragani)
 
 ---
 
