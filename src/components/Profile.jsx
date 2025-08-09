@@ -58,7 +58,7 @@ const Profile = () => {
 
   const portfolioCards = [
     {
-      href: "https://www.behance.net/gallery/216700213/My-Works",
+      href: "https://dineshn.me",
       title: "Graphic Design Portfolio"
     },
     {
