@@ -66,12 +66,16 @@ const Profile = () => {
       title: "Photography Portfolio"
     },
     {
+      href: "/resume.pdf",
+      title: "Resume"
+    },
+    {
       href: "https://codolio.com/profile/d_nex",
       title: "Competitive Programming Stats"
     },
     {
-      href: "/resume.pdf",
-      title: "Resume"
+      href: "https://sd.dineshn.xyz",
+      title: "Share'D"
     }
   ]
 
