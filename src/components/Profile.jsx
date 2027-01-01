@@ -87,7 +87,7 @@ const Profile = () => {
           {!imageError ? (
             <img 
               src="/profile-320.png"
-              srcSet="/profile-320.png 320w, /profile-640.png 640w, /logo.png 815w"
+              srcSet="/profile-320.png 320w, /profile-640.png 640w"
               sizes="160px"
               alt="Dinesh Naragani" 
               onError={handleImageError}
