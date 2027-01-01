@@ -58,13 +58,13 @@ const Profile = () => {
 
   const portfolioCards = [
     {
-      href: "https://gfx.dineshn.dev",
-      title: "Graphic Design Portfolio"
+      href: "https://fx.dineshn.dev",
+      title: "Design & Photography Portfolio"
     },
-    {
-      href: "https://gfx.dineshn.dev",
-      title: "Photography Portfolio"
-    },
+    // {
+    //   href: "https://fx.dineshn.dev",
+    //   title: "Photography Portfolio"
+    // },
     {
       href: "/resume_nD.pdf",
       title: "Resume"
